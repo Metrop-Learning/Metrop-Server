@@ -16,7 +16,10 @@ This is the backend of the main metrop site and the landing page site.
 It's also the backend behind our api.
 
 >[!WARNING]
->The Backend is in early development stage it will be officially out for the Metrop 0.9 release
+>The Backend is in early development stage it will be officially out for the Metrop 0.9 release (expected for early 2027).
+
+>[!CAUTION]
+>The Backend depend on a version of the main repositories which are not available at the moment. 
 
 ## Metrop Repositories :
 - [The main repositories/site of the project](https://github.com/Metrop-Learning/Metrop)
