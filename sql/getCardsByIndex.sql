@@ -1,5 +1,5 @@
 -- :name getCardsByIndex :many
-SELECT card_key_id,langs, picture_url,set_info,groups,types,
+SELECT card_key_id,picture_url,set_info,types,
     title ->> :lang AS titleOneLang, 
     text ->> :lang AS textOneLang,
     CASE 
