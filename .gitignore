@@ -1,0 +1,8 @@
+.env
+docker-compose.debug.yaml
+Dockerfile.debug
+data
+views
+.postman
+postman
+__pycache__
